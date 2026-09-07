@@ -17,6 +17,14 @@ Open **Nexus Theme → Theme Settings** or `/app/theme-settings`. You need the *
 
 A theme can also be limited to certain roles: open the theme record (Themes list) and fill **Restrict to Roles**. People without one of those roles will not see it.
 
+![Theme Settings](https://raw.githubusercontent.com/wiki/abbas0444/nexus_theme/images/dt-theme-settings.png)
+
+The **Login Page** section further down holds every word on the sign-in screen:
+
+![The Login Page section](https://raw.githubusercontent.com/wiki/abbas0444/nexus_theme/images/dt-theme-settings-login.png)
+
+See [Record Types](Record-Types) for the three record types the studios write to.
+
 ## Typical setups
 
 - *Company look for everyone, still free to personalise:* set a Site Default Theme, tick Allow Custom Themes, leave Restrict Theme Choice off.

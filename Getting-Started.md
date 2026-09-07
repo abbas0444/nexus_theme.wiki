@@ -11,6 +11,8 @@
 | **Frappe's own Switch Theme dialog** (avatar menu, Toggle Theme) | Every Nexus theme is listed there too, next to Frappe Light and Timeless Night |
 | Direct links | `/app/theme-studio`, `/app/sound-studio`, `/app/nexus-permission-inspector`, `/app/theme-settings` |
 
+![The apps screen and the avatar menu](https://raw.githubusercontent.com/wiki/abbas0444/nexus_theme/images/desk-avatar-menu.png)
+
 ## Your first five minutes as a Desk user
 
 1. Click your **avatar** (top-right) and choose **Theme Studio**.

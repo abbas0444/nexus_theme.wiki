@@ -12,6 +12,7 @@
 - [Permission Inspector](Permission-Inspector)
 - [Theme Settings](Theme-Settings)
 - [Login Page](Login-Page)
+- [Record Types](Record-Types)
 - [Recipes](Recipes)
 
 **Help**

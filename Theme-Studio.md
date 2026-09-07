@@ -61,6 +61,10 @@ Click **Customize** on any theme. The editor shows a **Live Preview** card and a
 | Font Weight | Lighter or bolder text overall |
 | Animation Speed | How fast hover and fade effects run |
 
+![The Basic tab of the editor](https://raw.githubusercontent.com/wiki/abbas0444/nexus_theme/images/studio-editor-basic.png)
+
+*The bar at the bottom is the readability check; it recalculates on every change.*
+
 ## Palettes: fill all 11 colours at once
 
 Open the **Palettes** tab and click a set. Every colour in the editor is filled together, and each set is checked for readability before it ships:
@@ -68,6 +72,8 @@ Open the **Palettes** tab and click a set. Every colour in the editor is filled 
 Indigo Mist · Forest Paper · Rose Quartz · Graphite Amber · Midnight Violet · Carbon Teal · Obsidian Rose · Nordic Frost
 
 Use a palette as a starting point, adjust anything you like, then save.
+
+![The Palettes tab](https://raw.githubusercontent.com/wiki/abbas0444/nexus_theme/images/studio-palettes.png)
 
 ## Generate: a theme from one brand colour
 
@@ -80,6 +86,8 @@ Open the **Generate** tab, enter your brand colour, choose **Light** or **Dark**
 | **High Contrast** | Stronger text and borders. Best for accessibility. |
 
 Each card shows its contrast numbers and a **Passes WCAG AA** badge. The generator solves for readability rather than fixed lightness steps, so it works whether your brand is yellow, navy or anything in between. Click a variant to fill the editor, then fine-tune and save.
+
+![Generating a theme from one brand colour](https://raw.githubusercontent.com/wiki/abbas0444/nexus_theme/images/studio-generate.png)
 
 ## Readability is checked before you save
 
@@ -95,12 +103,16 @@ If a check fails you get a clear message naming the pair of colours to fix. You 
 
 Click **Auto Light/Dark** in Theme Studio, choose a light theme and a dark theme, set the mode to **Automatic** and save. The Desk now follows your operating system: switch your computer to dark mode and the dark theme appears by itself.
 
+![Pairing a light theme with a dark one](https://raw.githubusercontent.com/wiki/abbas0444/nexus_theme/images/studio-auto-light-dark.png)
+
 ## Share, export, import, delete
 
 - **Share:** tick **Share with other users** when saving. The theme appears in everyone's Public Themes list. Untick it by saving again without the tick.
 - **Export:** select a theme and click **Export** to download it as a `.json` file.
 - **Import:** click **Import** and choose a `.json` file from another site. The file is validated before anything is saved, so a bad or edited file cannot harm your site.
 - **Delete:** open **My Custom Themes** and click **Delete** on the card. You can delete a theme even while you or a colleague are using it; whoever was using it drops back to the site default, or to Frappe's own look if there is none.
+
+![Saving a theme of your own](https://raw.githubusercontent.com/wiki/abbas0444/nexus_theme/images/studio-save-custom.png)
 
 ## Seeing the login page
 
