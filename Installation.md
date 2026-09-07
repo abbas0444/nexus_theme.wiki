@@ -4,13 +4,32 @@
 
 Open your site in the Frappe Cloud dashboard, choose **Apps → Install App**, and pick **Nexus Theme** from the Marketplace. Nothing else to do.
 
+## Which version do I need?
+
+There is one branch per framework version. Run `bench version` first and read the
+**frappe** line.
+
+| Your bench | Branch to install | Install with |
+|---|---|---|
+| Frappe / ERPNext **16** | `version-16` | `bench get-app --branch version-16 https://github.com/abbas0444/nexus_theme.git` |
+| Frappe / ERPNext **15** | `version-15` | `bench get-app --branch version-15 https://github.com/abbas0444/nexus_theme.git` |
+
+Both branches hold the same features; they differ only where the two frameworks
+differ. `main` is the same code as `version-16`, so leaving `--branch` out gets you
+the 16 build. Installing the wrong one damages nothing, but the app will not work
+properly — switch branches and migrate again.
+
+On Frappe Cloud you never choose a branch: the Marketplace listing installs the one
+that matches your site.
+
 ## On your own bench
 
-Run these commands. Replace `yoursite.com` with your site name.
+Run these commands. Replace `yoursite.com` with your site name, and use the branch
+from the table above.
 
 ```bash
 cd /path/to/your/bench
-bench get-app https://github.com/abbas0444/nexus_theme.git
+bench get-app --branch version-16 https://github.com/abbas0444/nexus_theme.git
 bench --site yoursite.com install-app nexus_theme
 bench --site yoursite.com migrate
 bench restart          # or restart `bench start` in development

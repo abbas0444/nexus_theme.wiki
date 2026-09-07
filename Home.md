@@ -14,6 +14,10 @@
 
 Everything is per user. Your theme and sounds are yours; nobody else sees them unless you share a theme on purpose.
 
+**Which version?** There is one branch per framework: install `version-16` on Frappe /
+ERPNext 16 and `version-15` on 15. See [Installation](Installation) for the exact
+command.
+
 ![The Nexus Theme workspace](https://raw.githubusercontent.com/wiki/abbas0444/nexus_theme/images/workspace.png)
 
 ## Start here
