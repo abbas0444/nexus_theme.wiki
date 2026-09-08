@@ -115,7 +115,7 @@ bench build --app nexus_theme      # rebuild the JS/CSS bundles after editing pu
 
 ## Code style
 
-The repository ships a pre-commit configuration with ruff (Python) and an ESLint configuration for the scripts. CI installs the app on a fresh site and runs the full test suite on every push to `main`.
+The repository ships a pre-commit configuration with ruff (Python) and an ESLint configuration for the scripts. CI installs the app on a fresh site and runs the full test suite on every push to either branch: `version-16` builds a Frappe 16 bench, `version-15` a Frappe 15 one, and each asserts the framework version it got before running the tests.
 
 ```bash
 pre-commit install

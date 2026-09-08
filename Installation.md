@@ -14,10 +14,10 @@ There is one branch per framework version. Run `bench version` first and read th
 | Frappe / ERPNext **16** | `version-16` | `bench get-app --branch version-16 https://github.com/abbas0444/nexus_theme.git` |
 | Frappe / ERPNext **15** | `version-15` | `bench get-app --branch version-15 https://github.com/abbas0444/nexus_theme.git` |
 
-Both branches hold the same features; they differ only where the two frameworks
-differ. `main` is the same code as `version-16`, so leaving `--branch` out gets you
-the 16 build. Installing the wrong one damages nothing, but the app will not work
-properly — switch branches and migrate again.
+There are only these two branches, and `version-16` is the repository's default, so
+leaving `--branch` out also gets you the 16 build. Both hold the same features; they
+differ only where the two frameworks differ. Installing the wrong one damages
+nothing, but the app will not work properly — switch branches and migrate again.
 
 On Frappe Cloud you never choose a branch: the Marketplace listing installs the one
 that matches your site.
