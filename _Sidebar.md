@@ -22,3 +22,7 @@
 - [How It Works](How-It-Works)
 - [Developer Guide](Developer-Guide)
 - [Release Notes](Release-Notes)
+
+**Legal**
+- [Terms of Service](Terms-of-Service)
+- [Privacy Policy](Privacy-Policy)
