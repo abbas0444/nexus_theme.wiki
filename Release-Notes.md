@@ -2,6 +2,10 @@
 
 All releases: https://github.com/abbas0444/nexus_theme/releases
 
+## 2.1.2
+
+**Graphite Dark in graphite.** Its sidebar was solid royal blue, the largest block of colour on the Desk in a theme meant to be quiet charcoal. It is now graphite and flat, with a deep blue active item that ties it to the blue buttons and links; the login panel follows. If you had retuned its sidebar yourself, your choice is kept.
+
 ## 2.1.1
 
 **One look from the sign-in screen to the Desk.** The login page's panel is now painted in the colour a theme is known by: its sidebar colour when the theme has a Solid or Gradient sidebar, otherwise its accent, with a glow of the button colour beside the Sign In button. Before, it followed the accent alone, so a theme like Cyberpunk Neon (magenta on the Desk, cyan links) signed people in on a teal panel.
