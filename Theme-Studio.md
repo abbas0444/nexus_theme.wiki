@@ -118,6 +118,10 @@ Click **Auto Light/Dark** in Theme Studio, choose a light theme and a dark theme
 
 Press **View Login** at the bottom of Theme Studio. A preview of the sign-in screen opens, painted with the theme you have selected, so you can judge it without signing out. See [Login Page](Login-Page).
 
+## Density: Compact, Comfortable or Spacious
+
+Just under the preview is a **Density** switch. It changes how much vertical room the Desk gives rows, fields and buttons — nothing else — and it is independent of the theme. Comfortable is Frappe's own spacing. See [Density](Density).
+
 ## Going back to plain Frappe
 
 Click **Reset to Default** at the bottom of Theme Studio, or choose Frappe Light, Timeless Night or Automatic in Frappe's own Switch Theme dialog. Both record that you want Frappe's built-in look, so an administrator's site default will not come back on your next reload. Pick any Nexus theme again to opt back in.

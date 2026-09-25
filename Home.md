@@ -7,6 +7,8 @@
 | Tool | Who it is for | What it does |
 |---|---|---|
 | **[Theme Studio](Theme-Studio)** | Everyone who uses the Desk | Pick one of 17 ready-made themes or build your own with a live preview, generate a theme from one brand colour, pair a light and a dark theme, share themes with the team, export and import themes as files. |
+| **[Command Palette](Command-Palette)** | Everyone who uses the Desk | *New in 2.0.* Ctrl+K / ⌘K. Type a few letters to go anywhere on the Desk, search documents, switch your theme or density, or open the studios. |
+| **[Density](Density)** | Everyone who uses the Desk | *New in 2.0.* Compact, Comfortable or Spacious spacing for rows, fields and buttons, chosen per person in Theme Studio. |
 | **[Sound Studio](Sound-Studio)** | Everyone who uses the Desk | Choose the sound the Desk plays on login, save, submit, cancel, delete, errors, email, alerts and notifications. Use a bundled preset or upload your own, set the volume, or mute everything. |
 | **[Permission Inspector](Permission-Inspector)** | System Managers | Pick a person or a role and see, record type by record type, what they may View, Edit, Create, Delete, Submit and Cancel, which role gives them that, and change it safely from the same screen. |
 | **[Theme Settings](Theme-Settings)** | System Managers | Site-wide controls: a default theme for everyone, an allowed list, whether people may build or share themes, the company logo and favicon, and a master switch for sounds. |
@@ -31,6 +33,8 @@ command.
 | Page | Read it when |
 |---|---|
 | [Theme Studio](Theme-Studio) | You want to change how the Desk looks |
+| [Command Palette](Command-Palette) | You want to reach anything on the Desk from the keyboard |
+| [Density](Density) | You want more rows on the screen, or more air |
 | [Sound Studio](Sound-Studio) | You want to change what the Desk sounds like |
 | [Permission Inspector](Permission-Inspector) | You need to know or change who can do what |
 | [Theme Settings](Theme-Settings) | You administer the site: default theme, branding, allowed themes, sounds on or off |

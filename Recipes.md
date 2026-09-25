@@ -2,6 +2,17 @@
 
 Exact clicks for the tasks people ask about most.
 
+## Getting around
+
+**I want to open Sales Invoice without touching the mouse.**
+Ctrl+K, type `sal inv`, Enter. For a new one, type `new sal inv`.
+
+**I want more rows on my screen.**
+Theme Studio → Density → **Compact**. Or Ctrl+K, type `compact`, Enter.
+
+**I want the whole site to start out Compact.**
+Theme Settings → Default Density → Compact. Anyone who has chosen their own density keeps it.
+
 ## Looks
 
 **I want dark mode at night and light in the day.**

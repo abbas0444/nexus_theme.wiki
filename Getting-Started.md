@@ -7,7 +7,7 @@
 | **Avatar menu** (top-right) | Theme Studio, Sound Settings |
 | **Apps screen** (the grid icon or `/apps`) | A **Nexus Theme** tile that opens the workspace |
 | **Nexus Theme workspace** (`/app/nexus-theme`) | Shortcuts to Theme Studio, Sound Studio, Themes, Theme Settings and Permission Inspector, plus cards for every record type the app owns |
-| **Search bar** (Ctrl+K / Cmd+K) | Type `Theme Studio`, `Sound Studio`, `Permission Inspector` or `Theme Settings` |
+| **Command palette** (Ctrl+K / ⌘K, or Ctrl+Shift+P) | Type `theme`, `sound`, `permission` or `settings` and press Enter — see [Command Palette](Command-Palette) |
 | **Frappe's own Switch Theme dialog** (avatar menu, Toggle Theme) | Every Nexus theme is listed there too, next to Frappe Light and Timeless Night |
 | Direct links | `/app/theme-studio`, `/app/sound-studio`, `/app/nexus-permission-inspector`, `/app/theme-settings` |
 
@@ -18,8 +18,10 @@
 1. Click your **avatar** (top-right) and choose **Theme Studio**.
 2. Click any theme card and watch the **Live Preview**.
 3. Press **Apply**. The whole Desk changes at once, on every device you log in from.
+   While you are there, try the **Density** switch under the preview: Compact fits more on the screen, Spacious gives forms more air. See [Density](Density).
 4. Open the avatar menu again and choose **Sound Settings**.
 5. Press **Preview** on any row, pick a preset chip you like, and close the dialog. Everything saved as you went.
+6. Press **Ctrl+K** anywhere and type the first letters of a record type, a report or a theme. See [Command Palette](Command-Palette).
 
 That is all most people ever need. When you want more, read [Theme Studio](Theme-Studio) and [Sound Studio](Sound-Studio).
 

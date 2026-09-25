@@ -8,6 +8,8 @@
 
 **Guides**
 - [Theme Studio](Theme-Studio)
+- [Command Palette](Command-Palette)
+- [Density](Density)
 - [Sound Studio](Sound-Studio)
 - [Permission Inspector](Permission-Inspector)
 - [Theme Settings](Theme-Settings)

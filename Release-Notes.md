@@ -2,6 +2,36 @@
 
 All releases: https://github.com/abbas0444/nexus_theme/releases
 
+## 2.0.0
+
+**New: the Command Palette.** Press **Ctrl+K** (⌘K on a Mac) or Ctrl+Shift+P anywhere on the Desk. Open any record type, report, page or workspace, jump back to something you had open, search documents, switch your theme or density, mute sounds, open the studios — without the mouse. On Frappe 16 the shortcut used to focus the search bar; Ctrl+G still opens global search. See [Command Palette](Command-Palette).
+
+**New: Density modes.** **Compact**, **Comfortable** or **Spacious** under the preview in Theme Studio, or from the palette. Vertical spacing only, independent of the theme, per person, with a site default in Theme Settings. Comfortable is exactly the old spacing, so nothing changes until someone chooses. See [Density](Density).
+
+**New: a "What's new" card**, shown once per person after an upgrade to a release that has something to say, with a button to each new feature. It never comes back for patch releases, and can be reopened from the palette.
+
+**Fixes, all from a full review of the app**
+
+- Nobody can create or change another person's theme or sound preference through the REST API, and a row planted that way before the fix can be saved over by its rightful user.
+- A Theme User cannot mark a theme as bundled, share it when sharing is off, or read other people's private themes through the API.
+- Two people may give their themes the same name; importing never overwrites a theme you already have.
+- Automatic light/dark keeps separate colour overrides for each half, applying a theme while it is on replaces the half it belongs to, and Theme Studio opens on the overrides already saved instead of wiping them.
+- A dark palette applied over a light theme now switches the Desk's polarity with it.
+- Custom sounds play from the first page load; the notification (bell) sound plays; Default, Clear and Reset no longer silence an event until reload; the login chime plays once per sign-in; turning Allow User Sounds off no longer mutes Frappe's own sounds.
+- Toast messages are readable on dark themes; the sidebar's active item is styled on Frappe 16; the login page works right-to-left.
+- The Permission Inspector no longer removes a rule's other rights when its last basic right is unticked, refuses to orphan field-level rules, reports own-only and shared access honestly, and clears caches after the save commits.
+- The Theme Studio and Sound Studio dialogs are removed from the page when closed; the navbar logo shows on Frappe 16; the avatar-menu entries appear on every visit to the desktop; the theme cache is per person.
+- Private files chosen as favicon or logo are skipped on the login page (guests cannot load them) with a warning in Theme Settings.
+
+**Upgrading**
+
+```bash
+bench update                      # or: cd apps/nexus_theme && git pull
+bench --site yoursite.com migrate
+bench build --app nexus_theme
+bench restart
+```
+
 ## 1.2.0
 
 - The sign-in screen has its own **Login Brand Name** and **Login Brand Logo** in Theme Settings, so it no longer has to borrow the site's app name.

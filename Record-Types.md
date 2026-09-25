@@ -62,6 +62,7 @@ One row per person, named after their account. It is what makes a theme follow s
 | **Mode** | *Single* uses one theme always; *Automatic* follows the computer's light/dark setting |
 | **Dark Theme** | Used after dark when Mode is *Automatic* |
 | **Overrides** | Colours they changed by hand on top of the theme, as JSON |
+| **Density** | Compact, Comfortable or Spacious. Empty means "follow the site's Default Density". A row may hold only a density and no theme. |
 
 **When to create one:** never, in normal use. The row appears by itself the first time someone presses **Apply**.
 

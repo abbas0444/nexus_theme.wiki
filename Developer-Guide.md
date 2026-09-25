@@ -30,7 +30,7 @@ All methods live in `nexus_theme.api` and are whitelisted, so they work from `fr
 ```python
 # Themes
 get_available_themes()                       # defaults, owned, public
-get_active_theme()                           # theme, mode, dark theme, overrides, source
+get_active_theme()                           # theme, mode, dark theme, overrides, dark_overrides, density, source
 set_active_theme(theme_name, overrides=None) # apply a theme (+ optional colour overrides)
 set_theme_mode("Automatic", dark_theme="dracula")
 clear_active_theme()                         # back to Frappe's own look
@@ -40,6 +40,14 @@ export_theme(theme_name)                     # portable JSON
 import_theme(payload, share_public=0)
 get_recommended_palettes()                   # the 8 curated palettes
 generate_palette(seed="#8c6f3f", is_dark=0)  # 3 accessible variants from one colour
+
+# Density
+get_density()                                # {density: "compact", source: "user"|"site_default"|"default"}
+set_density("compact")                       # key or label; empty means "follow the site default"
+
+# What's new (nexus_theme.whats_new)
+get_notes()                                  # the notes for the running release series
+mark_seen()                                  # remember that this person has seen them
 
 # Sounds
 get_user_sounds()                            # enabled flag + event -> {url, volume}
@@ -81,7 +89,22 @@ ThemeManager.handOffToFrappe();                                  // back to Frap
 
 SoundManager.applyMapping({ save: { url: "/files/pop.wav", volume: 0.7 } });
 SoundManager.setEnabled(false);
+
+NexusDensity.modes();           // [{ key, label, description }, …]
+NexusDensity.get();             // "comfortable"
+NexusDensity.set("compact");    // applies and saves; returns a Promise
+
+window.openCommandPalette();    // open the palette
+NexusCommandPalette.register({  // add a command of your own; returns an unregister function
+	label: "Close the month",
+	hint: "Accounts",
+	keywords: ["period", "closing"],
+	run: () => frappe.set_route("period-closing-voucher", "new"),
+});
+window.openNexusWhatsNew();     // show the "What's new" card again
 ```
+
+Registered commands appear under **Actions** in the palette. Density changes raise a `nexus-density-change` event on `document` with `{ detail: { density } }`, and the page carries `html[data-density]` for your own stylesheets.
 
 To open the Permission Inspector on a given person or role from your own code:
 

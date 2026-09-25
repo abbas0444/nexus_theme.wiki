@@ -6,6 +6,7 @@ Open **Nexus Theme → Theme Settings** or `/app/theme-settings`. You need the *
 |---|---|
 | **Site Default Theme** | Applied to everyone who has not chosen a theme. Leave blank to keep Frappe's stock look. People who chose Frappe's own look on purpose are left alone. |
 | **Apply to Login & Website** | Also applies the site default theme to the login page and the public website, not only the Desk. |
+| **Default Density** | Compact, Comfortable or Spacious for everyone who has not chosen a density of their own in Theme Studio. Comfortable is Frappe's own spacing. See [Density](Density). |
 | **Allow Custom Themes** | Lets people build and save their own themes in Theme Studio. |
 | **Allow Public Sharing** | Lets people share a custom theme with everyone on the site. |
 | **Restrict Theme Choice** + **Allowed Themes** | Shows only the listed themes in Theme Studio. Anyone already using another theme keeps it; they are not reset. |

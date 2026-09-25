@@ -7,7 +7,7 @@ A short tour of what the app stores and how each feature reaches the screen. You
 | Record type | Purpose |
 |---|---|
 | Theme Definition | One theme: 11 colours, font, size, weight, corner radius, animation speed, hover lift, owner, public flag, role restrictions. The 17 bundled ones are marked *Is Default* and ship as fixtures. |
-| User Theme Preference | One row per person: the active theme, the mode (Single or Automatic), the dark theme for Automatic, per-user colour overrides, and the *Use Frappe's Built-in Theme* opt-out. |
+| User Theme Preference | One row per person: the active theme, the mode (Single or Automatic), the dark theme for Automatic, per-user colour overrides, the density, and the *Use Frappe's Built-in Theme* opt-out. |
 | User Sound Preference + User Sound Mapping | One row per person with the master switch and a child row per event (file and volume). |
 | Theme Settings | The single site-wide settings record. |
 | Allowed Theme, Theme Role | Child tables behind Allowed Themes and Restrict to Roles. |
@@ -17,6 +17,18 @@ A short tour of what the app stores and how each feature reaches the screen. You
 The active theme is placed in the page's boot data, so the first paint is already themed. The theme manager script writes the theme's values into CSS variables on the page and marks the page light or dark; Frappe's own components pick the variables up. Frappe's built-in Switch Theme dialog is extended so Nexus themes appear there, and choosing one of Frappe's own themes hands control back cleanly.
 
 When **Apply to Login & Website** is on, the same CSS variables are injected into the login page and public web pages from the site default theme.
+
+## How the command palette finds things
+
+Everything under **Go to** comes from the boot data Frappe already sends to every Desk page — the record types you may read and create, your reports, pages and workspaces — so opening the palette costs no request. **Recent** reads Frappe's own recent list and this session's route history. **Search** calls Frappe's global search with your permissions, after a short pause in typing, and ignores any reply that arrives for an earlier query. Theme names are fetched once per minute when the palette is open.
+
+## How density reaches the screen
+
+Your density travels in the boot data and is written as `html[data-density]` before anything draws; a copy in the browser covers the moment before boot on a reload. A stylesheet keyed on that attribute redefines Frappe's own height and padding variables and a set of selectors for rows, fields, buttons and sidebar items. Comfortable sets no attribute, so it is Frappe's own spacing untouched.
+
+## How the "What's new" card decides
+
+The release notes live in the app's code, keyed by version. Boot carries whether the signed-in person has seen the running release series; the card shows once, and dismissing it stores the version as a user default and clears that person's boot cache. Patch releases never show it.
 
 ## How a sound plays
 
