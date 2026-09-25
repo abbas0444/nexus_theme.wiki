@@ -4,6 +4,8 @@
 
 ![Gradient, Solid, Tinted, and Tinted with module icon colours](https://raw.githubusercontent.com/wiki/abbas0444/nexus_theme/images/sidebar-skins.png)
 
+![A Gradient sidebar on a whole page](https://raw.githubusercontent.com/wiki/abbas0444/nexus_theme/images/sidebar-skin-gradient.png)
+
 ## The settings
 
 Open **Theme Studio**, pick a theme, and look under **Customize → Sidebar**.

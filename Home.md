@@ -25,6 +25,10 @@ command.
 
 ![The Nexus Theme workspace](https://raw.githubusercontent.com/wiki/abbas0444/nexus_theme/images/workspace.png)
 
+A theme repaints the whole Desk, not only the app's own screens. ERPNext's Selling workspace in Cyberpunk Neon:
+
+![The Selling workspace in Cyberpunk Neon](https://raw.githubusercontent.com/wiki/abbas0444/nexus_theme/images/selling-dashboard.png)
+
 **New in 2.1:** sidebar skins, the mini rail (Ctrl+Shift+B) and an optional home page.
 
 ![Four sidebar skins](https://raw.githubusercontent.com/wiki/abbas0444/nexus_theme/images/sidebar-skins.png)

@@ -6,6 +6,10 @@ It is **off by default**. Installing the app changes nothing about `/login` unti
 
 ![The Nexus login page](https://raw.githubusercontent.com/wiki/abbas0444/nexus_theme/images/login-page.png)
 
+![The Nexus login page on a phone](https://raw.githubusercontent.com/wiki/abbas0444/nexus_theme/images/login-phone.png)
+
+*On a phone the panel steps aside and the form fills the screen.*
+
 *Every word on that panel is yours to write. This screenshot is a site that put its
 own name in the Panel Headline; a fresh install shows a plain "Welcome back" until
 an administrator types something else.*

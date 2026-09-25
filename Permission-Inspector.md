@@ -24,6 +24,10 @@ Under it you see the person's roles, warnings that matter (the account is disabl
 
 ![Looking at one person](https://raw.githubusercontent.com/wiki/abbas0444/nexus_theme/images/inspector-person.png)
 
+![Looking at one role](https://raw.githubusercontent.com/wiki/abbas0444/nexus_theme/images/inspector-role.png)
+
+*A role instead of a person: who holds it, and what it allows across every record type.*
+
 *The six counters follow every edit you make below, before anything is saved.*
 
 ## Step 2: read the table

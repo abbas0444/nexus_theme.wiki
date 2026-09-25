@@ -2,7 +2,11 @@
 
 Sound Studio is where you choose what the Desk sounds like. Open it from the **avatar menu** as **Sound Settings**, from the **Nexus Theme** workspace, or at `/app/sound-studio`.
 
-![Sound Studio](https://raw.githubusercontent.com/wiki/abbas0444/nexus_theme/images/sound-studio.png)
+![Sound Studio](https://raw.githubusercontent.com/wiki/abbas0444/nexus_theme/images/sound-studio-top.png)
+
+*The first events and the master switch.*
+
+![More events in Sound Studio](https://raw.githubusercontent.com/wiki/abbas0444/nexus_theme/images/sound-studio.png)
 
 ## The flow
 

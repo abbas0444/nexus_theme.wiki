@@ -4,6 +4,10 @@ Theme Studio is where you choose how the Desk looks. Open it from the **avatar m
 
 ![Theme Studio with the live preview and the theme gallery](https://raw.githubusercontent.com/wiki/abbas0444/nexus_theme/images/theme-studio.png)
 
+*The same studio on a dark theme:*
+
+![Theme Studio on Tokyo Night](https://raw.githubusercontent.com/wiki/abbas0444/nexus_theme/images/theme-studio-dark.png)
+
 ## The five-minute flow
 
 1. Click your **avatar** (top-right) and choose **Theme Studio**.
