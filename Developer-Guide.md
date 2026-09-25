@@ -30,7 +30,7 @@ All methods live in `nexus_theme.api` and are whitelisted, so they work from `fr
 ```python
 # Themes
 get_available_themes()                       # defaults, owned, public
-get_active_theme()                           # theme, mode, dark theme, overrides, dark_overrides, density, source
+get_active_theme()                           # theme, mode, dark theme, overrides, dark_overrides, density, sidebar_collapsed, source
 set_active_theme(theme_name, overrides=None) # apply a theme (+ optional colour overrides)
 set_theme_mode("Automatic", dark_theme="dracula")
 clear_active_theme()                         # back to Frappe's own look
@@ -40,6 +40,13 @@ export_theme(theme_name)                     # portable JSON
 import_theme(payload, share_public=0)
 get_recommended_palettes()                   # the 8 curated palettes
 generate_palette(seed="#8c6f3f", is_dark=0)  # 3 accessible variants from one colour
+
+# Mini rail
+get_sidebar_collapsed()                      # {collapsed: 0|1}
+set_sidebar_collapsed(1)
+
+# Home page
+get_home_data()                              # greeting name, tiles with to-do counts, settings
 
 # Density
 get_density()                                # {density: "compact", source: "user"|"site_default"|"default"}
@@ -102,6 +109,11 @@ NexusCommandPalette.register({  // add a command of your own; returns an unregis
 	run: () => frappe.set_route("period-closing-voucher", "new"),
 });
 window.openNexusWhatsNew();     // show the "What's new" card again
+
+NexusRail.isCollapsed();
+NexusRail.set(true);            // fold the sidebar (saved); returns a Promise
+NexusRail.toggle();
+window.openNexusHome();
 ```
 
 Registered commands appear under **Actions** in the palette. Density changes raise a `nexus-density-change` event on `document` with `{ detail: { density } }`, and the page carries `html[data-density]` for your own stylesheets.

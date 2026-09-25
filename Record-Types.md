@@ -63,6 +63,7 @@ One row per person, named after their account. It is what makes a theme follow s
 | **Dark Theme** | Used after dark when Mode is *Automatic* |
 | **Overrides** | Colours they changed by hand on top of the theme, as JSON |
 | **Density** | Compact, Comfortable or Spacious. Empty means "follow the site's Default Density". A row may hold only a density and no theme. |
+| **Collapse Sidebar** | Ticked while this person keeps the sidebar folded to a rail. See [Mini Rail](Mini-Rail). |
 
 **When to create one:** never, in normal use. The row appears by itself the first time someone presses **Apply**.
 

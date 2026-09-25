@@ -124,6 +124,12 @@ Just under the preview is a **Density** switch. It changes how much vertical roo
 
 ![The Density switch under the live preview](https://raw.githubusercontent.com/wiki/abbas0444/nexus_theme/images/studio-density.png)
 
+## Sidebar
+
+Under **Customize → Sidebar**: the Sidebar Style (Plain, Tinted, Solid, Gradient), a wave pattern, module icon colours, and in Advanced the three sidebar colours. The preview and the contrast check follow along. See [Sidebar Skins](Sidebar-Skins).
+
+![The Sidebar group](https://raw.githubusercontent.com/wiki/abbas0444/nexus_theme/images/studio-sidebar.png)
+
 ## Going back to plain Frappe
 
 Click **Reset to Default** at the bottom of Theme Studio, or choose Frappe Light, Timeless Night or Automatic in Frappe's own Switch Theme dialog. Both record that you want Frappe's built-in look, so an administrator's site default will not come back on your next reload. Pick any Nexus theme again to opt back in.

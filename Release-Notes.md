@@ -2,6 +2,25 @@
 
 All releases: https://github.com/abbas0444/nexus_theme/releases
 
+## 2.1.0
+
+**New: sidebar skins.** A theme can paint the sidebar **Tinted**, **Solid** or **Gradient**, with an optional wave pattern and module icons in their own colours. Most bundled themes come with one; tune yours in Theme Studio under Sidebar. Every combination is contrast-checked. See [Sidebar Skins](Sidebar-Skins).
+
+**New: the mini rail.** **Ctrl+Shift+B**, Frappe's chevron or Ctrl+/ fold the sidebar to its icons; hover to peek at the labels without the page moving. Remembered per person. See [Mini Rail](Mini-Rail).
+
+**New: an optional home page.** A greeting, shortcuts and a tile for every workspace you can open, with a count of your open to-dos. Switch it on in Theme Settings. See [Home Page](Home-Page).
+
+![The What's new card for 2.1](https://raw.githubusercontent.com/wiki/abbas0444/nexus_theme/images/whats-new-2-1.png)
+
+**Upgrading**
+
+```bash
+bench update                      # or: cd apps/nexus_theme && git pull
+bench --site yoursite.com migrate
+bench build --app nexus_theme
+bench restart
+```
+
 ## 2.0.0
 
 **New: the Command Palette.** Press **Ctrl+K** (⌘K on a Mac) or Ctrl+Shift+P anywhere on the Desk. Open any record type, report, page or workspace, jump back to something you had open, search documents, switch your theme or density, mute sounds, open the studios — without the mouse. On Frappe 16 the shortcut used to focus the search bar; Ctrl+G still opens global search. See [Command Palette](Command-Palette).

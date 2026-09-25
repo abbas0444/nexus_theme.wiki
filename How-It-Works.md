@@ -30,6 +30,18 @@ Your density travels in the boot data and is written as `html[data-density]` bef
 
 The release notes live in the app's code, keyed by version. Boot carries whether the signed-in person has seen the running release series; the card shows once, and dismissing it stores the version as a user default and clears that person's boot cache. Patch releases never show it.
 
+## How a sidebar skin reaches the screen
+
+The theme's sidebar settings travel with the rest of the theme. The theme manager works out any colour left on Auto (the same calculation the server uses for its contrast check), writes them into four CSS variables and marks the page with the style. A stylesheet keyed on that mark paints Frappe 16's sidebar, or Frappe 15's top bar. Module icon colours come from a small script that tags each sidebar item with its module as the sidebar is drawn.
+
+## How the mini rail works
+
+On Frappe 16 the rail is Frappe's own collapsed sidebar: the app saves your choice, draws the sidebar in that state from the first paint, adds the shortcut and the hover peek, and saves Frappe's own chevron and Ctrl+/ too. On Frappe 15 the same choice hides the side column of each page.
+
+## How the home page becomes the landing
+
+When it is switched on, the boot data sent to the Desk names the home page as the page to open for an empty address, which is how Frappe itself picks its landing. Nothing is stored, so switching it off restores Frappe's own landing on the next load.
+
 ## How a sound plays
 
 The sound manager script wraps Frappe's sound player: it swaps in your chosen file per event, applies the volume, honours the master switch and cuts every sound at three seconds. The app registers its own audio element for every event, so it never depends on Frappe's stock sound files staying in place.

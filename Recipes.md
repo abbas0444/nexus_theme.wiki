@@ -10,6 +10,15 @@ Ctrl+K, type `sal inv`, Enter. For a new one, type `new sal inv`.
 **I want more rows on my screen.**
 Theme Studio → Density → **Compact**. Or Ctrl+K, type `compact`, Enter.
 
+**I want the whole width for a big report.**
+Ctrl+Shift+B folds the sidebar to a rail. Press it again to bring it back. See [Mini Rail](Mini-Rail).
+
+**I want a coloured sidebar.**
+Theme Studio → pick a theme → Customize → Sidebar → Sidebar Style **Gradient** → Apply. See [Sidebar Skins](Sidebar-Skins).
+
+**I want everyone to land on a home page.**
+Theme Settings → Use the Nexus Home Page → Save. See [Home Page](Home-Page).
+
 **I want the whole site to start out Compact.**
 Theme Settings → Default Density → Compact. Anyone who has chosen their own density keeps it.
 

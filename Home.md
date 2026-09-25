@@ -7,6 +7,9 @@
 | Tool | Who it is for | What it does |
 |---|---|---|
 | **[Theme Studio](Theme-Studio)** | Everyone who uses the Desk | Pick one of 17 ready-made themes or build your own with a live preview, generate a theme from one brand colour, pair a light and a dark theme, share themes with the team, export and import themes as files. |
+| **[Sidebar Skins](Sidebar-Skins)** | Everyone who uses the Desk | *New in 2.1.* Tinted, Solid or Gradient sidebars with an optional pattern and module icon colours, part of each theme. |
+| **[Mini Rail](Mini-Rail)** | Everyone who uses the Desk | *New in 2.1.* Ctrl+Shift+B folds the sidebar to its icons; hover to peek. |
+| **[Home Page](Home-Page)** | System Managers switch it on | *New in 2.1.* A landing page with a greeting, shortcuts and a tile for every workspace you can open. |
 | **[Command Palette](Command-Palette)** | Everyone who uses the Desk | *New in 2.0.* Ctrl+K / ⌘K. Type a few letters to go anywhere on the Desk, search documents, switch your theme or density, or open the studios. |
 | **[Density](Density)** | Everyone who uses the Desk | *New in 2.0.* Compact, Comfortable or Spacious spacing for rows, fields and buttons, chosen per person in Theme Studio. |
 | **[Sound Studio](Sound-Studio)** | Everyone who uses the Desk | Choose the sound the Desk plays on login, save, submit, cancel, delete, errors, email, alerts and notifications. Use a bundled preset or upload your own, set the volume, or mute everything. |
@@ -21,6 +24,10 @@ ERPNext 16 and `version-15` on 15. See [Installation](Installation) for the exac
 command.
 
 ![The Nexus Theme workspace](https://raw.githubusercontent.com/wiki/abbas0444/nexus_theme/images/workspace.png)
+
+**New in 2.1:** sidebar skins, the mini rail (Ctrl+Shift+B) and an optional home page.
+
+![Four sidebar skins](https://raw.githubusercontent.com/wiki/abbas0444/nexus_theme/images/sidebar-skins.png)
 
 **New in 2.0:** press Ctrl+K anywhere on the Desk.
 
@@ -37,6 +44,9 @@ command.
 | Page | Read it when |
 |---|---|
 | [Theme Studio](Theme-Studio) | You want to change how the Desk looks |
+| [Sidebar Skins](Sidebar-Skins) | You want a coloured sidebar |
+| [Mini Rail](Mini-Rail) | You want the sidebar out of the way |
+| [Home Page](Home-Page) | You want the Desk to open on a home page |
 | [Command Palette](Command-Palette) | You want to reach anything on the Desk from the keyboard |
 | [Density](Density) | You want more rows on the screen, or more air |
 | [Sound Studio](Sound-Studio) | You want to change what the Desk sounds like |
