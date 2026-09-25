@@ -25,6 +25,10 @@ The **Login Page** section further down holds every word on the sign-in screen:
 
 ![The Login Page section](https://raw.githubusercontent.com/wiki/abbas0444/nexus_theme/images/dt-theme-settings-login.png)
 
+The **Home Page** section switches on the [Home Page](Home-Page):
+
+![The Home Page section](https://raw.githubusercontent.com/wiki/abbas0444/nexus_theme/images/dt-theme-settings-home.png)
+
 See [Record Types](Record-Types) for the three record types the studios write to.
 
 ## Typical setups

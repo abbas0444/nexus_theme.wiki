@@ -58,7 +58,7 @@ Filters above the table:
 
 A panel opens on the right with:
 
-- **What can Abbas do here?** Every applicable action with a Yes or No in words, checked live with Frappe so it is exactly what the system enforces right now.
+- **What can Abbas do here?** Every applicable action in words, worked out by Frappe's own permission engine from their roles, the way it decides for a record: **Yes**, **No**, **Own only** (only on records they created) or **Shared records only** (no role allows it, but some records were shared with them). A User Permission can still narrow which records a Yes applies to; *Which records?* shows it.
 - **Why?** Each role's rule in words: *Role Accounts User allows: View, Edit, Create, Submit…*
 - **Which records?** Any User Permission that narrows this record type, such as *Only where Company is Acme Ltd*.
 - The **standard rules before they were customised**, if someone changed them.

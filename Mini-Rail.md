@@ -19,6 +19,10 @@ Hover the rail for a moment and it opens over the page, labels and all, without 
 
 ![Hovering the rail peeks it open](https://raw.githubusercontent.com/wiki/abbas0444/nexus_theme/images/sidebar-rail-peek.png)
 
+In the command palette, type `side`:
+
+![Collapse sidebar in the command palette](https://raw.githubusercontent.com/wiki/abbas0444/nexus_theme/images/command-palette-rail.png)
+
 ## Remembered for you
 
 The choice is saved for your account, not for the browser, so it follows you to every device. It lives in the **Collapse Sidebar** field on your [User Theme Preference](Record-Types).

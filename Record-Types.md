@@ -28,6 +28,9 @@ Open one and you see exactly the values Theme Studio edits, in four groups: **Id
 | **Public** | Everyone on the site sees it under *Public Themes* |
 | **Restrict to Roles** | Empty shows it to everyone; fill it in and only those roles see it |
 | **Colors / Buttons / Typography** | The eleven colours, font family, base size and weight, corner radius |
+| **Sidebar** | Sidebar Style (Plain, Tinted, Solid, Gradient), Sidebar Pattern, Module Icon Tints, and optional Sidebar Background, Text and Active Item colours. Empty colours are worked out from the accent. |
+
+![The Sidebar group of a Theme Definition](https://raw.githubusercontent.com/wiki/abbas0444/nexus_theme/images/dt-theme-definition-sidebar.png)
 
 ### When to create one by hand
 

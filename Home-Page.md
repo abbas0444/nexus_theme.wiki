@@ -6,7 +6,10 @@
 
 ## Switching it on
 
-An administrator ticks **Use the Nexus Home Page** in [Theme Settings](Theme-Settings) and saves. From the next page load the Desk opens on the home page for every Desk user. Untick it and the Desk goes straight back to Frappe's own landing.
+An administrator ticks **Use the Nexus Home Page** in [Theme Settings](Theme-Settings) and saves.
+
+![The Home Page section of Theme Settings](https://raw.githubusercontent.com/wiki/abbas0444/nexus_theme/images/dt-theme-settings-home.png)
+ From the next page load the Desk opens on the home page for every Desk user. Untick it and the Desk goes straight back to Frappe's own landing.
 
 | Setting | What it does |
 |---|---|
@@ -25,6 +28,10 @@ An administrator ticks **Use the Nexus Home Page** in [Theme Settings](Theme-Set
 It follows your theme, your [Density](Density) and right-to-left languages:
 
 ![The home page on a dark theme](https://raw.githubusercontent.com/wiki/abbas0444/nexus_theme/images/nexus-home-dark.png)
+
+The *Compact list* layout:
+
+![The home page in the Compact list layout](https://raw.githubusercontent.com/wiki/abbas0444/nexus_theme/images/nexus-home-list.png)
 
 ## Good to know
 

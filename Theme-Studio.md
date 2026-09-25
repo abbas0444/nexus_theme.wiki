@@ -25,12 +25,16 @@ Click a different card and only the preview changes — the Desk behind it stays
 |---|---|
 | **Default Themes** | The 17 themes that ship with the app |
 | **My Custom Themes** | Themes you saved. Only you see them, and you can delete them here. |
-| **Public Themes** | Themes your colleagues chose to share with everyone |
+| **Shared by Others** | Themes your colleagues chose to share with everyone |
 
 The 17 bundled themes:
 
 - **Dark:** Midnight Indigo, Graphite Dark, Nord Frost, Dracula, Tokyo Night, GitHub Dark, Material Ocean, Cyberpunk Neon
 - **Light:** GitHub Light, Solarized Light, Ocean Breeze, Forest Green, Rose Quartz, Mint Fresh, Solar Warmth, Sepia Reader, High Contrast
+
+![My Custom Themes and Shared by Others](https://raw.githubusercontent.com/wiki/abbas0444/nexus_theme/images/studio-lists.png)
+
+*A theme of your own sits under My Custom Themes; one a colleague shared shows under Shared by Others.*
 
 ## The editor: Basic and Advanced
 
@@ -65,6 +69,10 @@ Click **Customize** on any theme. The editor shows a **Live Preview** card and a
 
 *The bar at the bottom is the readability check; it recalculates on every change.*
 
+**Advanced** shows every colour, and the sidebar's own colours with an **Auto** button each:
+
+![The Advanced tab of the editor](https://raw.githubusercontent.com/wiki/abbas0444/nexus_theme/images/studio-editor-advanced.png)
+
 ## Palettes: fill all 11 colours at once
 
 Open the **Palettes** tab and click a set. Every colour in the editor is filled together, and each set is checked for readability before it ships:
@@ -97,7 +105,11 @@ Every theme you save is tested first:
 - text on cards must reach **4.5 : 1**
 - button text on buttons must reach **3.0 : 1**
 
-If a check fails you get a clear message naming the pair of colours to fix. You cannot save a theme nobody can read.
+- sidebar text on a Tinted, Solid or Gradient sidebar must reach **4.5 : 1**, against the far end of a gradient and against the highlighted item too
+
+If a check fails you get a clear message naming the pair of colours to fix. You cannot save a theme nobody can read. When one fails in the editor, **Auto-fix** nudges the colour until it passes.
+
+![The live contrast check](https://raw.githubusercontent.com/wiki/abbas0444/nexus_theme/images/studio-contrast.png)
 
 ## Automatic light and dark
 
@@ -107,7 +119,7 @@ Click **Auto Light/Dark** in Theme Studio, choose a light theme and a dark theme
 
 ## Share, export, import, delete
 
-- **Share:** tick **Share with other users** when saving. The theme appears in everyone's Public Themes list. Untick it by saving again without the tick.
+- **Share:** tick **Share with other users** when saving. The theme appears in everyone's Shared by Others list. Untick it by saving again without the tick.
 - **Export:** select a theme and click **Export** to download it as a `.json` file.
 - **Import:** click **Import** and choose a `.json` file from another site. The file is validated before anything is saved, so a bad or edited file cannot harm your site.
 - **Delete:** open **My Custom Themes** and click **Delete** on the card. You can delete a theme even while you or a colleague are using it; whoever was using it drops back to the site default, or to Frappe's own look if there is none.
