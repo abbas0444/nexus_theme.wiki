@@ -45,7 +45,7 @@ Everything you type is shown as plain text, so a stray angle bracket in your cop
 
 ## How it follows the theme
 
-The page takes its colours from the **Site Default Theme**: background, text, inputs, the accent, the button and the corner radius. The panel's gradient is mixed from that theme's accent colour, so it stays on-brand whatever you choose. Set a light theme and the page is light; set a dark one and it is dark. With no site default set, the page uses a neutral light palette.
+The page takes its colours from the **Site Default Theme**: background, text, inputs, the accent, the button and the corner radius. The panel is painted in the colour the theme is known by: its sidebar colour when the theme has a Solid or Gradient sidebar, otherwise its accent, with a glow of the button colour beside the Sign In button. So the sign-in screen and the Desk look like one product. Set a light theme and the page is light; set a dark one and it is dark. With no site default set, the page uses a neutral light palette.
 
 Someone who has already picked a theme of their own on the Desk sees the login page in **their** theme. The browser remembers it, and the page repaints before it is shown, so there is no flash of the wrong colours. Nothing about that is sent to the server; it never leaves their browser.
 

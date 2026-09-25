@@ -2,6 +2,23 @@
 
 All releases: https://github.com/abbas0444/nexus_theme/releases
 
+## 2.1.1
+
+**One look from the sign-in screen to the Desk.** The login page's panel is now painted in the colour a theme is known by: its sidebar colour when the theme has a Solid or Gradient sidebar, otherwise its accent, with a glow of the button colour beside the Sign In button. Before, it followed the accent alone, so a theme like Cyberpunk Neon (magenta on the Desk, cyan links) signed people in on a teal panel.
+
+**Cyberpunk Neon, calmer.** The sidebar is a deep violet gradient instead of full magenta with a wave, the active item a muted magenta that matches the buttons, and the links stay cyan: dark base, neon accents.
+
+**Readable "switched-on" buttons.** The Filters button (and any other light-primary button) is a wash of the accent with the theme's own text colour, instead of a gray block with an accent-coloured count.
+
+**Upgrading**
+
+```bash
+bench update                      # or: cd apps/nexus_theme && git pull
+bench --site yoursite.com migrate
+bench build --app nexus_theme
+bench restart
+```
+
 ## 2.1.0
 
 **New: sidebar skins.** A theme can paint the sidebar **Tinted**, **Solid** or **Gradient**, with an optional wave pattern and module icons in their own colours. Most bundled themes come with one; tune yours in Theme Studio under Sidebar. Every combination is contrast-checked. See [Sidebar Skins](Sidebar-Skins).
