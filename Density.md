@@ -12,6 +12,14 @@
 
 Open **Theme Studio** and look just under the preview: a **Density** switch with the three positions. Click one and the whole Desk changes at once, and stays that way on every device you sign in from.
 
+![The Density switch under the live preview in Theme Studio](https://raw.githubusercontent.com/wiki/abbas0444/nexus_theme/images/studio-density.png)
+
+![The same list in Compact and in Spacious](https://raw.githubusercontent.com/wiki/abbas0444/nexus_theme/images/density-list.png)
+
+*The Item list at Compact (left) and Spacious (right): the same twelve rows, a fifth less height or a fifth more.*
+
+![The same form in Compact and in Spacious](https://raw.githubusercontent.com/wiki/abbas0444/nexus_theme/images/density-form.png)
+
 From the [Command Palette](Command-Palette): press Ctrl+K, type `compact`, `comfortable` or `spacious`, and press Enter.
 
 Density is independent of the theme. You can be on Frappe's own look and still be Compact, and switching themes never touches it.

@@ -2,6 +2,12 @@
 
 *New in 2.0.* Press **Ctrl+K** (**⌘K** on a Mac) on any Desk page, or **Ctrl+Shift+P**. A box opens with a search field and, before you type anything, the documents you had open most recently. Start typing and the list narrows as you go; the letters that matched are highlighted. **↑ ↓** move, **Enter** runs, **Esc** closes.
 
+![The command palette, empty: recent documents and actions](https://raw.githubusercontent.com/wiki/abbas0444/nexus_theme/images/command-palette.png)
+
+![The command palette after typing "sal inv"](https://raw.githubusercontent.com/wiki/abbas0444/nexus_theme/images/command-palette-search.png)
+
+*Type `sal inv`: Sales Invoice, its reports, and New Sales Invoice, with the matched letters highlighted.*
+
 ## What it can reach
 
 | Group | What is in it |
@@ -24,6 +30,8 @@
 - On Frappe 16 the Desk used Ctrl+K for its own search bar; the palette takes that shortcut over. **Ctrl+G** still opens Frappe's global search, and the search bar itself is where it always was. On Frappe 15 Ctrl+K was free.
 - The palette only ever shows what you are allowed to open. Record types, reports and workspaces come from your own permissions, and document search runs through Frappe's global search with your permissions applied.
 - It works whether or not you use a Nexus theme, and follows the theme's colours when you do.
+
+![The command palette on a dark theme](https://raw.githubusercontent.com/wiki/abbas0444/nexus_theme/images/command-palette-dark.png)
 
 ## For developers
 

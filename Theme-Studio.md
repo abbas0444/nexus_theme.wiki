@@ -122,6 +122,8 @@ Press **View Login** at the bottom of Theme Studio. A preview of the sign-in scr
 
 Just under the preview is a **Density** switch. It changes how much vertical room the Desk gives rows, fields and buttons — nothing else — and it is independent of the theme. Comfortable is Frappe's own spacing. See [Density](Density).
 
+![The Density switch under the live preview](https://raw.githubusercontent.com/wiki/abbas0444/nexus_theme/images/studio-density.png)
+
 ## Going back to plain Frappe
 
 Click **Reset to Default** at the bottom of Theme Studio, or choose Frappe Light, Timeless Night or Automatic in Frappe's own Switch Theme dialog. Both record that you want Frappe's built-in look, so an administrator's site default will not come back on your next reload. Pick any Nexus theme again to opt back in.

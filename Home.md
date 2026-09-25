@@ -22,6 +22,10 @@ command.
 
 ![The Nexus Theme workspace](https://raw.githubusercontent.com/wiki/abbas0444/nexus_theme/images/workspace.png)
 
+**New in 2.0:** press Ctrl+K anywhere on the Desk.
+
+![The command palette](https://raw.githubusercontent.com/wiki/abbas0444/nexus_theme/images/command-palette-search.png)
+
 ## Start here
 
 1. **[Installation](Installation)**: one command on your bench, or one click on Frappe Cloud.

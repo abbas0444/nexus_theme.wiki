@@ -10,6 +10,8 @@ All releases: https://github.com/abbas0444/nexus_theme/releases
 
 **New: a "What's new" card**, shown once per person after an upgrade to a release that has something to say, with a button to each new feature. It never comes back for patch releases, and can be reopened from the palette.
 
+![The What's new card](https://raw.githubusercontent.com/wiki/abbas0444/nexus_theme/images/whats-new.png)
+
 **Fixes, all from a full review of the app**
 
 - Nobody can create or change another person's theme or sound preference through the REST API, and a row planted that way before the fix can be saved over by its rightful user.
